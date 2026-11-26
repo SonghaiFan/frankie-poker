@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/brand/**"
+      - "public/**"
       - "site/**"
       - "services/promptPreview.ts"
       - "docs/readme/banner.png"

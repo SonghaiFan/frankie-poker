@@ -27,5 +27,6 @@
       "note": "Current lobby with the synthetic Guest name and rule-based Local Practice selected; no paid model calls.",
       "captured_on": "2026-11-05"
     }
-  ]
+  ],
+  "icon": "assets/icon.svg"
 }
