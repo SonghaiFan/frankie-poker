@@ -1,6 +1,8 @@
 name: Deploy home page
 
 on:
+  schedule:
+    - cron: '28 6 * * *'
   push:
     branches: [main]
     paths:
@@ -40,6 +42,11 @@ jobs:
       - name: Assemble site
         run: ./scripts/build-site.sh
       - uses: actions/configure-pages@v5
+      - name: Apply and verify shared series footer
+        uses: SonghaiFan/SonghaiFan/.github/actions/series-footer@main
+        with:
+          series: frankie
+          site-root: _site
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
@@ -56,6 +63,6 @@ jobs:
           echo "Pages artifact index did not become ready"
           exit 1
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@f33f41b675f0ab2dc5a6863c9a170fe83af3571e # v4.0.0: REST artifact lookup
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
