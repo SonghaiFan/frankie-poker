@@ -4,49 +4,59 @@
 
 <p align="center">和语言模型一起打扑克。给它们策略，看看它们如何出牌。</p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction / 项目介绍</a> · <a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 使用指南</a></p>
+<p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction / 项目介绍</a> · <a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-poker/issues">Issues</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Poker — actual application interface"></p>
 
-## What it does / 可以做什么
+## Quick Start / 本地运行
 
-- Try a key-free Local Practice table or choose opponents through OpenRouter.<br>无需 key 即可体验 Local Practice，或通过 OpenRouter 选择对手。
-- Give each opponent a model, play style and strategy prompt.<br>为每个对手设置模型、打法与策略提示词。
-- Preview decisions for sample hands and extend the available poker information with plugins.<br>预览示例手牌的决策，并通过插件扩展可用的扑克信息。
+Requires Node.js 22+ and npm. **Local Practice** runs offline with no API key. For OpenRouter model venues or headless CLI tournaments, copy [`.env.example`](.env.example) to `.env.local` and set `OPENROUTER_API_KEY` (local development only—never deploy a build containing an embedded key).
 
-## Run locally / 本地运行
-
-Use Node.js 22+ and npm.
-
-使用 Node.js 22+ 和 npm。
+需要 Node.js 22+ 与 npm。**Local Practice** 可完全离线运行，无需 API key。如需连接 OpenRouter 模型场馆或运行命令行锦标赛，请复制 [`.env.example`](.env.example) 为 `.env.local` 并填入 `OPENROUTER_API_KEY`（仅限本地开发，切勿部署包含内嵌密钥的构建产物）。
 
 ```sh
+git clone https://github.com/SonghaiFan/frankie-poker.git
+cd frankie-poker
 npm ci
 npm run dev
 ```
 
-Open the Vite URL and choose **Local Practice** to start without an API key. OpenRouter setup is in the project guide.
+## Architecture & Structure / 技术栈与目录结构
 
-打开 Vite 地址，选择 **Local Practice** 即可无需 API key 开始。OpenRouter 配置见项目指南。
+Built with **React 19**, **TypeScript**, **Vite 6**, **Tailwind CSS 4**, **Framer Motion**, **Matter.js**, **Lucide React**, and **LobeHub Icons**.
 
-## Before you start / 开始之前
+基于 **React 19**、**TypeScript**、**Vite 6**、**Tailwind CSS 4**、**Framer Motion**、**Matter.js**、**Lucide React** 与 **LobeHub Icons** 构建。
 
-Chips are virtual. Local Practice uses offline rules; other venues make model calls using your OpenRouter balance. This is an experimental playground, not a solved GTO engine or a controlled benchmark.
+- `App.tsx`, `constants.ts`, `types.ts` — Application entry, venue presets, and core poker domain types<br>应用主入口、牌室预设与核心德州扑克类型定义
+- `components/` — Table UI, prompt editor, street preview, lobby, and AI connection settings<br>牌桌界面、提示词编辑器、逐街预览、大厅与 AI 连接配置组件
+- `services/` — Poker rules engine, prompt preview builder, OpenRouter provider clients, and bankroll storage<br>扑克引擎、请求预览构造、OpenRouter 模型适配与本地资金存储
+- `plugins/` — Extensible poker formula and algorithm plugins ([plugins/AGENTS.md](plugins/AGENTS.md))<br>可扩展的扑克变量公式与算法插件系统
+- `scripts/` — Local practice tests, variable plugin checks, AI connection test, tournament runner, and site build script<br>本地练习测试、变量插件测试、连接检测、锦标赛脚本与介绍页构建脚本
+- `docs/` — [Agent guide](docs/agent-guide.md), [plugin guides](docs/algorithm-plugins.md), and [project guide](docs/guide.md) (also read [AGENTS.md](AGENTS.md))<br>[Agent 指南](docs/agent-guide.md)、[插件文档](docs/algorithm-plugins.md)与[项目指南](docs/guide.md)（同时参阅 [AGENTS.md](AGENTS.md)）
 
-筹码为虚拟筹码。Local Practice 使用离线规则；其他场馆会消耗你的 OpenRouter 余额调用模型。这是实验性游乐场，并非已求解的 GTO 引擎或受控基准测试。
+## Development & Testing / 开发与测试
 
-## For developers / 开发说明
+| Command / 命令 | Description / 说明 |
+| --- | --- |
+| `npm run dev` | Start Vite dev server / 启动 Vite 开发服务器 |
+| `npm run build` | Build production bundle (`vite build`) / 构建生产版本 |
+| `npm run preview` | Preview production build locally / 本地预览生产构建 |
+| `npm run test:local` | Run offline Local Practice engine check / 运行离线本地练习引擎测试 |
+| `npm run test:variables` | Verify poker variables and formula plugins / 校验扑克变量与公式插件 |
+| `npm run test:connection` | Test OpenRouter model connection / 测试 OpenRouter 模型连接 |
+| `npm run tournament` | Run headless CLI tournament with `.env.local` / 使用 `.env.local` 运行无头锦标赛 |
 
-```sh
-npm run test:local
-npm run build
-```
+## Contributing / 参与贡献
 
-Read [AGENTS.md](AGENTS.md), the [agent guide](docs/agent-guide.md), and the plugin instructions before changing strategy variables or algorithms.
+1. Fork the repo and create a branch from `main`; read [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before changing strategy variables or plugins.<br>Fork 本仓库并从 `main` 创建分支；修改策略变量或插件前请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)。
+2. Verify your changes with `npm run test:local`, `npm run test:variables`, and `npm run build`.<br>运行 `npm run test:local`、`npm run test:variables` 与 `npm run build` 验证改动。
+3. Open a Pull Request describing your changes and test output.<br>提交 Pull Request，说明改动内容与测试结果。
 
-修改策略变量或算法前，请阅读 [AGENTS.md](AGENTS.md)、[开发指南](docs/agent-guide.md)与插件说明。
+## License / 许可证
 
-[Project guide / 项目指南](docs/guide.md) · [Artwork / 视觉素材](docs/readme/README.md)
+Licensed under the [MIT License](LICENSE). Third-party assets and attributions are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+本项目采用 [MIT 许可证](LICENSE)，第三方素材与致谢见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ---
 
