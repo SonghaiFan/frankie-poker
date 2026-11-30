@@ -2,19 +2,23 @@
 
 <p align="center"><b>Play poker with language models. Give them a strategy. See how they play.</b></p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction</a> · <a href="https://poker.songhai.site">Open app</a> · <a href="docs/guide.md">Guide</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center">和语言模型一起打扑克。给它们策略，看看它们如何出牌。</p>
+
+<p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction / 项目介绍</a> · <a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 使用指南</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Poker — actual application interface"></p>
 
-## What it does
+## What it does / 可以做什么
 
-- Try a key-free Local Practice table or choose opponents through OpenRouter.
-- Give each opponent a model, play style and strategy prompt.
-- Preview decisions for sample hands and extend the available poker information with plugins.
+- Try a key-free Local Practice table or choose opponents through OpenRouter.<br>无需 key 即可体验 Local Practice，或通过 OpenRouter 选择对手。
+- Give each opponent a model, play style and strategy prompt.<br>为每个对手设置模型、打法与策略提示词。
+- Preview decisions for sample hands and extend the available poker information with plugins.<br>预览示例手牌的决策，并通过插件扩展可用的扑克信息。
 
-## Run locally
+## Run locally / 本地运行
 
 Use Node.js 22+ and npm.
+
+使用 Node.js 22+ 和 npm。
 
 ```sh
 npm ci
@@ -23,11 +27,15 @@ npm run dev
 
 Open the Vite URL and choose **Local Practice** to start without an API key. OpenRouter setup is in the project guide.
 
-## Before you start
+打开 Vite 地址，选择 **Local Practice** 即可无需 API key 开始。OpenRouter 配置见项目指南。
+
+## Before you start / 开始之前
 
 Chips are virtual. Local Practice uses offline rules; other venues make model calls using your OpenRouter balance. This is an experimental playground, not a solved GTO engine or a controlled benchmark.
 
-## For developers
+筹码为虚拟筹码。Local Practice 使用离线规则；其他场馆会消耗你的 OpenRouter 余额调用模型。这是实验性游乐场，并非已求解的 GTO 引擎或受控基准测试。
+
+## For developers / 开发说明
 
 ```sh
 npm run test:local
@@ -36,7 +44,9 @@ npm run build
 
 Read [AGENTS.md](AGENTS.md), the [agent guide](docs/agent-guide.md), and the plugin instructions before changing strategy variables or algorithms.
 
-[Project guide](docs/guide.md) · [Artwork](docs/readme/README.md)
+修改策略变量或算法前，请阅读 [AGENTS.md](AGENTS.md)、[开发指南](docs/agent-guide.md)与插件说明。
+
+[Project guide / 项目指南](docs/guide.md) · [Artwork / 视觉素材](docs/readme/README.md)
 
 ---
 
