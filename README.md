@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction / 项目介绍</a> · <a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-poker/issues">Issues</a></p>
 
-<p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Poker — actual application interface"></p>
+<p align="center"><img src="docs/images/gameplay-desktop.gif" width="760" alt="Frankie Poker — live desktop gameplay recording"></p>
 
 ## Quick Start / 本地运行
 
