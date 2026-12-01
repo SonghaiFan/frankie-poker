@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Frankie Poker</title>
-  <meta name="description" content="An open-source Texas Hold'em playground. Play against language models, give each opponent a strategy, and see how they play." />
+  <meta name="description" content="No-Limit Texas Hold'em against local bots or AI models. Customize each opponent's strategy and preview every street." />
   <meta name="theme-color" content="#13251d" />
   <meta property="og:title" content="Frankie Poker" />
   <meta property="og:description" content="Play poker with language models. Give them a strategy. See how they play." />
@@ -13,9 +13,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:image" content="https://songhaifan.github.io/frankie-poker/images/banner.png" />
   <link rel="canonical" href="https://songhaifan.github.io/frankie-poker/" />
-  
   <link rel="stylesheet" href="style.css" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
 <body>
   <header class="top">
     <a class="brand" href="#" aria-label="Frankie Poker">
@@ -44,56 +44,41 @@
         <span lang="zh">和大模型打德州扑克。<br /><em>给它一套打法，看它怎么出牌。</em></span>
       </h1>
       <p class="lede">
-        <span lang="en">An open-source No-Limit Texas Hold'em playground. Pick opponents, choose their models, edit their instructions, and inspect exactly what they see before taking a strategy to the table.</span>
-        <span lang="zh">一个开源的无限注德州扑克实验场。挑选对手、为它们选择模型、编辑提示词，并在上桌前逐街预览模型能看到的信息。</span>
+        <span lang="en">No-Limit Texas Hold'em against free local bots or live AI opponents—customize their strategies and preview every street before you deal.</span>
+        <span lang="zh">无限注德州扑克实验场：免密钥本地练习，或定制策略与各大模型同桌对弈。</span>
       </p>
       <div class="cta">
         <a class="btn primary" href="https://poker.songhai.site">
           <span lang="en">Play in your browser</span><span lang="zh">在浏览器中开玩</span>
         </a>
-        <a class="btn" href="#use">
-          <span lang="en">How it works</span><span lang="zh">了解玩法</span>
+        <a class="btn" href="#venues">
+          <span lang="en">Explore the rooms</span><span lang="zh">浏览牌室</span>
         </a>
       </div>
       <p class="fineprint">
-        <span lang="en">Virtual chips · Free practice, no key · Bring your own key for AI opponents · MIT</span>
-        <span lang="zh">虚拟筹码 · 免密钥本地练习 · AI 对手使用你自己的 key · MIT 开源</span>
+        <span lang="en">Virtual chips · Free local practice · Bring your own OpenRouter key for AI</span>
+        <span lang="zh">虚拟筹码 · 免费本地练习 · AI 对手使用你自己的 OpenRouter Key</span>
       </p>
 
       <figure class="shot hero-shot">
-        <img src="images/practice-current.png" width="1468" height="1247" alt="Current key-free Local Practice table with a sample player, five rule-based opponents and the hand log" fetchpriority="high" />
+        <img src="images/practice-current.png" width="1468" height="1247" alt="Local Practice Texas Hold'em table with five opponents and hand log" fetchpriority="high" />
       </figure>
     </section>
 
-    <section class="section" id="use">
-      <div class="section-head"><h2><span lang="en">Your first free hand</span><span lang="zh">第一手免费练习</span></h2><p><span lang="en">A name identifies local saved settings. It is not an online account or a shared multiplayer room.</span><span lang="zh">名字用于区分本地设置，不是线上账号，也不是多人联机房间。</span></p></div>
-      <ol class="first-hand">
-        <li><h3><span lang="en">Enter a name</span><span lang="zh">输入名字</span></h3><p><span lang="en">Choose Local Practice. The table can have one to nine opponents; here every opponent uses the local rules.</span><span lang="zh">选择本地练习，可配置一到九名对手；这里所有对手都使用本地规则。</span></p></li>
-        <li><h3><span lang="en">Deal and act</span><span lang="zh">发牌并行动</span></h3><p><span lang="en">Press Practice locally, then I'm ready. Use the available Call/Check, Raise and sizing controls. Swipe your hole cards upward to fold.</span><span lang="zh">点击本地练习，再点 I'm ready。使用当前可选的跟注／过牌、加注与金额控件；向上滑动底牌弃牌。</span></p></li>
-        <li><h3><span lang="en">Read the hand log</span><span lang="zh">回看本手记录</span></h3><p><span lang="en">Follow positions, bets and the practice bot's short rule explanation. Leave the table to return to the lobby; practice does not spend your bankroll.</span><span lang="zh">查看位置、下注与规则对手的简短说明。退出回到大厅，练习不消耗资金。</span></p></li>
-      </ol>
-    </section>
-    <section class="section" id="streets">
-      <div class="section-head"><h2><span lang="en">Two private cards. A shared board.</span><span lang="zh">两张底牌，共享牌面。</span></h2><p><span lang="en">In Hold'em, the best five-card hand can use either, both or neither of your two hole cards. The board appears across the flop, turn and river; a betting round separates each reveal.</span><span lang="zh">德州扑克用最佳五张牌比较，可以使用两张、一张或零张底牌。公共牌依次经过翻牌、转牌与河牌，每次揭示之间有一轮下注。</span></p></div>
-      <div class="street-example">
-        <div><div class="street-buttons" role="group" aria-label="Sample street"><button type="button" data-street="0" aria-pressed="true"><span lang="en">Preflop</span><span lang="zh">翻前</span></button><button type="button" data-street="3" aria-pressed="false"><span lang="en">Flop</span><span lang="zh">翻牌</span></button><button type="button" data-street="4" aria-pressed="false"><span lang="en">Turn</span><span lang="zh">转牌</span></button><button type="button" data-street="5" aria-pressed="false"><span lang="en">River</span><span lang="zh">河牌</span></button></div><p><span lang="en">Your hole cards</span><span lang="zh">你的底牌</span></p><div id="sample-hole" class="sample-cards"></div><p><span lang="en">Public board</span><span lang="zh">已揭示公共牌</span></p><div id="sample-board" class="sample-cards" aria-live="polite"></div><noscript><p>Enable JavaScript for the card example. / 牌面示例需要 JavaScript。</p></noscript></div>
-        <div class="street-copy"><p><span lang="en">This unsaved explainer reads the same sample cards as the app's request-preview source. It reveals only the selected street, not another player's cards, and does not evaluate or send a decision.</span><span lang="zh">这个不保存数据的说明组件从应用请求预览源码读取同一组示例牌，只揭示所选街的牌面，不读取对手底牌，也不计算或发送决策。</span></p><p><span lang="en">Win the pot when everyone else folds, or compare hands at showdown. No-limit raises are bounded by the chips a player has; the app offers the currently legal actions.</span><span lang="zh">其他人都弃牌时即可赢得底池，否则在摊牌时比较牌力。无限注的上限仍是玩家现有筹码；应用会提供当前合法操作。</span></p><a href="https://www.pokerstars.com/poker/learn/lesson/texas-holdem-rules/"><span lang="en">Rules reference: PokerStars Learn</span><span lang="zh">规则参考：PokerStars Learn</span></a></div>
-      </div>
-    </section>
     <!-- Venues -->
-    <section class="section">
+    <section class="section" id="venues">
       <div class="section-head">
         <h2><span lang="en">Six rooms, one bankroll</span><span lang="zh">六个牌室，一份资金</span></h2>
         <p>
-          <span lang="en">Local Practice gives you 1,000 practice chips at 5/10 blinds. It leaves your separate bankroll and opponent records unchanged. Model venues start with a 500-chip bankroll; a room opens when you can cover its buy-in.</span>
-          <span lang="zh">本地练习提供 1,000 练习筹码、5/10 盲注，不改变独立的资金与对手记录。模型牌室初始资金为 500 筹码；余额足够支付买入时，相应牌室即可进入。</span>
+          <span lang="en">Warm up free with 1,000 practice chips, or climb from 1/2 to 2,500/5,000 as your bankroll grows.</span>
+          <span lang="zh">用 1,000 练习筹码免费热身，或随资金增长一路闯入更高盲注的牌室。</span>
         </p>
       </div>
       <ul class="venues">
         <li class="venue v-local">
           <div class="venue-text">
             <h3><span lang="en">Local Practice</span><span lang="zh">本地练习</span></h3>
-            <p><span lang="en">Rule-based · No API key</span><span lang="zh">规则对手 · 无需密钥</span></p>
+            <p><span lang="en">Rule-based · Free</span><span lang="zh">规则对手 · 免费</span></p>
           </div>
           <img src="venues/local-practice.png" alt="" loading="lazy" />
         </li>
@@ -136,100 +121,99 @@
     </section>
 
     <!-- Features -->
-    <section class="section">
+    <section class="section" id="features">
       <div class="section-head">
         <h2><span lang="en">Write the opponent, then play it</span><span lang="zh">先写对手，再和它打</span></h2>
       </div>
 
       <div class="feature">
-        <figure class="shot"><img src="images/preview-current.png" width="1468" height="1247" alt="The prompt editor with searchable poker variables and a street-by-street preview" loading="lazy" /></figure>
+        <figure class="shot"><img src="images/preview-current.png" width="1468" height="1247" alt="Strategy prompt editor with street-by-street preview" loading="lazy" /></figure>
         <div class="feature-text">
           <h3><span lang="en">Edit the prompt. Preview every street.</span><span lang="zh">编辑提示词，逐街预览。</span></h3>
           <p>
-            <span lang="en">Each seat has its own model, style and saved instructions. Search for registered information such as position or pot odds, then preview the request on four sample streets locally. Edits save immediately; Done only closes the editor. Preview does not ask a model to act.</span>
-            <span lang="zh">每个座位都有自己的模型、风格与保存的指令。搜索位置、底池赔率等已注册信息，在四条示例街上预览请求。编辑会立即保存，Done 只关闭面板；Preview 不会请求模型出牌。</span>
+            <span lang="en">Give each seat its own model, play style, and instructions—with live poker variables like position and pot odds.</span>
+            <span lang="zh">为每个座位配置专属模型、风格与指令，随时预览它在各条街能看到的牌局信息。</span>
           </p>
         </div>
       </div>
 
       <div class="feature flip">
-        <figure class="shot"><img src="images/lobby-current.png" width="1468" height="1247" alt="The lobby: bankroll, venue cards and the opponents at your table" loading="lazy" /></figure>
+        <figure class="shot"><img src="images/lobby-current.png" width="1468" height="1247" alt="Lobby showing bankroll, rooms, and table seats" loading="lazy" /></figure>
         <div class="feature-text">
           <h3><span lang="en">Pick your table.</span><span lang="zh">挑选你的牌桌。</span></h3>
           <p>
-            <span lang="en">Play against JEV, Gemini, Claude, GPT, Grok, DeepSeek and Kimi through OpenRouter. Add or remove seats, swap models per opponent, and your bankroll and settings are saved in your browser.</span>
-            <span lang="zh">通过 OpenRouter 对战 JEV、Gemini、Claude、GPT、Grok、DeepSeek 和 Kimi。增减座位、为每个对手切换模型，资金和设置都保存在你的浏览器里。</span>
+            <span lang="en">Seat JEV, Gemini, Claude, GPT, Grok, DeepSeek, and Kimi via OpenRouter, and swap models anytime.</span>
+            <span lang="zh">通过 OpenRouter 对战 JEV、Gemini、Claude、GPT、Grok、DeepSeek 与 Kimi，自由增减座位。</span>
           </p>
         </div>
       </div>
 
       <div class="feature">
-        <figure class="shot phone"><img src="images/gameplay-mobile.gif" width="390" height="844" alt="A hand played on a phone-sized screen" loading="lazy" /></figure>
+        <figure class="shot phone"><img src="images/gameplay-mobile.gif" width="390" height="844" alt="Playing a hand on mobile" loading="lazy" /></figure>
         <div class="feature-text">
-          <h3><span lang="en">Made for phones, too.</span><span lang="zh">手机上同样好用。</span></h3>
+          <h3><span lang="en">Made for phones, too.</span><span lang="zh">手机上同样顺手。</span></h3>
           <p>
-            <span lang="en">A minimal table that works one-handed on mobile and spreads out on desktop. English and Chinese UI, with your own avatar and felt colour.</span>
-            <span lang="zh">极简牌桌，手机上单手可玩，桌面端自然展开。支持中英文界面，可自选头像与桌布颜色。</span>
+            <span lang="en">Swipe up to fold one-handed on mobile or spread out on desktop—in English or Chinese, with custom felt colours.</span>
+            <span lang="zh">手机端上滑即可弃牌，支持中英文界面、自选头像与桌布颜色。</span>
           </p>
         </div>
       </div>
-
-      <ul class="mini">
-        <li>
-          <h3><span lang="en">Extend the poker info</span><span lang="zh">扩展扑克变量</span></h3>
-          <p>
-            <span lang="en">Add formulas in JSON or register algorithm plugins. New variables appear in the editor automatically.</span>
-            <span lang="zh">用 JSON 写公式，或注册算法插件，新变量会自动出现在编辑器里。</span>
-          </p>
-        </li>
-        <li>
-          <h3><span lang="en">Agent-friendly</span><span lang="zh">适合交给 AI agent</span></h3>
-          <p>
-            <span lang="en">Hand the repo to your coding agent to set up, draft strategies, or add plugins ; with checks it can run.</span>
-            <span lang="zh">把项目交给你的编程 agent：配置环境、撰写策略、增加插件，并附带可运行的检查。</span>
-          </p>
-        </li>
-        <li>
-          <h3><span lang="en">Honest about what it is</span><span lang="zh">实事求是</span></h3>
-          <p>
-            <span lang="en">An experimental playground ; not a solved GTO engine or a controlled model benchmark.</span>
-            <span lang="zh">这是一个实验场;;不是 GTO 求解器，也不是严格的模型评测。</span>
-          </p>
-        </li>
-      </ul>
     </section>
 
-    <section class="section" id="information"><div class="section-head"><h2><span lang="en">Understand what the model receives</span><span lang="zh">理解模型收到的信息</span></h2></div><div class="information-grid"><article><h3><span lang="en">Situation, not omniscience</span><span lang="zh">局面，而非全知视角</span></h3><p><span lang="en">Requests include the acting player's hole cards, revealed board, public stacks, position, betting history and registered derived information. Equity estimates and inferred ranges carry uncertainty. Missing observations remain unknown.</span><span lang="zh">请求包括行动玩家的底牌、已揭示公共牌、公开筹码、位置、下注记录与已注册的衍生信息。估算胜率和推断范围都有不确定性，缺失的观察并不等于零。</span></p></article><article><h3><span lang="en">Style is a decision policy</span><span lang="zh">风格是一种决策方式</span></h3><p><span lang="en">Let the model decide uses the model on every street. A chosen style can use preflop charts before handing later streets to the model. Chat-model action probabilities describe play frequencies, not winning chances; JEV uses a different decision contract.</span><span lang="zh">Let the model decide 会逐街使用模型；选定风格时，翻前可能先使用图表，后续再交给模型。聊天模型的行动概率表示打法频率，不是获胜概率；JEV 使用不同的决策协议。</span></p></article></div></section>
-    <section class="section recordings"><div class="section-head"><h2><span lang="en">Watch the table in motion</span><span lang="zh">看看牌桌如何运转</span></h2><p><span lang="en">Earlier real desktop and phone recordings are retained. The new stills above show the current inspected interface.</span><span lang="zh">保留此前真实录制的桌面与手机操作，上方新增静态图展示本次检查的当前界面。</span></p></div><details><summary><span lang="en">Play desktop recording</span><span lang="zh">播放桌面录制</span></summary><img src="images/gameplay-desktop.gif" width="960" height="675" loading="lazy" alt="Earlier actual desktop hand recording" /></details></section>
-    <!-- Quickstart -->
+    <!-- Interactive Streets -->
+    <section class="section" id="streets">
+      <div class="section-head">
+        <h2><span lang="en">Two private cards. A shared board.</span><span lang="zh">两张底牌，共享牌面。</span></h2>
+        <p><span lang="en">Build the best five-card hand across four betting rounds—step through a sample deal below.</span><span lang="zh">在四轮下注中凑出最佳五张牌——点击下方切换查看每一街。</span></p>
+      </div>
+      <div class="street-example">
+        <div>
+          <div class="street-buttons" role="group" aria-label="Sample street">
+            <button type="button" data-street="0" aria-pressed="true"><span lang="en">Preflop</span><span lang="zh">翻前</span></button>
+            <button type="button" data-street="3" aria-pressed="false"><span lang="en">Flop</span><span lang="zh">翻牌</span></button>
+            <button type="button" data-street="4" aria-pressed="false"><span lang="en">Turn</span><span lang="zh">转牌</span></button>
+            <button type="button" data-street="5" aria-pressed="false"><span lang="en">River</span><span lang="zh">河牌</span></button>
+          </div>
+          <p><span lang="en">Your hole cards</span><span lang="zh">你的底牌</span></p>
+          <div id="sample-hole" class="sample-cards"></div>
+          <p><span lang="en">Public board</span><span lang="zh">已揭示公共牌</span></p>
+          <div id="sample-board" class="sample-cards" aria-live="polite"></div>
+          <noscript><p>Enable JavaScript for the card example. / 牌面示例需要 JavaScript。</p></noscript>
+        </div>
+        <div class="street-copy">
+          <p><span lang="en">Switch streets to watch the board unfold from two hidden cards to the river. Take the pot when everyone folds, or win at showdown.</span><span lang="zh">切换各条街，看公共牌如何从翻前一路展开到河牌。逼退全部对手或摊牌胜出即可赢下底池。</span></p>
+          <a href="https://www.pokerstars.com/poker/learn/lesson/texas-holdem-rules/"><span lang="en">Texas Hold'em rules ↗</span><span lang="zh">德州扑克规则参考 ↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start -->
     <section class="section" id="start">
       <div class="section-head">
-        <h2><span lang="en">Play in your browser</span><span lang="zh">在浏览器中开始</span></h2>
+        <h2><span lang="en">Start playing</span><span lang="zh">立即开玩</span></h2>
       </div>
       <ol class="ways">
         <li>
-          <h3><span lang="en">Online</span><span lang="zh">在线开玩</span></h3>
+          <h3><span lang="en">Play in your browser</span><span lang="zh">在浏览器中开始</span></h3>
           <p>
-            <span lang="en">Open <a href="https://poker.songhai.site">poker.songhai.site</a>. Local Practice works right away, no key. For model opponents, tap your avatar, open <b>AI connection</b> and paste your own <a href="https://openrouter.ai/settings/keys">OpenRouter key</a>. It stays in your browser; requests go straight to the provider.</span>
-            <span lang="zh">打开 <a href="https://poker.songhai.site">poker.songhai.site</a>，本地练习无需 key 即可开玩。想和模型对战，点击你的头像，在 <b>AI 连接</b> 中填入你自己的 <a href="https://openrouter.ai/settings/keys">OpenRouter key</a>。key 只保存在你的浏览器里，请求直接发往模型服务商。</span>
+            <span lang="en">Jump straight into Local Practice at <a href="https://poker.songhai.site">poker.songhai.site</a> with no sign-up. To play AI models, tap your avatar, open <b>AI connection</b>, and paste your <a href="https://openrouter.ai/settings/keys">OpenRouter key</a>.</span>
+            <span lang="zh">打开 <a href="https://poker.songhai.site">poker.songhai.site</a> 即可免登录开始本地练习。想挑战大模型，点击头像打开 <b>AI 连接</b> 并填入你的 <a href="https://openrouter.ai/settings/keys">OpenRouter Key</a>。</span>
           </p>
           <a class="btn primary small" href="https://poker.songhai.site"><span lang="en">Open the app</span><span lang="zh">打开应用</span></a>
         </li>
       </ol>
-      <p class="note">
-        <span lang="en">Use a key with a spending limit. Chips are virtual; model calls use your own API balance.</span>
-        <span lang="zh">建议使用设置了消费上限的 key。筹码是虚拟的，模型调用消耗你自己的 API 余额。</span>
-      </p>
-      <p class="note"><span lang="en">Bankroll, seat instructions and preferences stay in browser storage per origin and player name. Hosted connection keys also remain there until Clear key. Changing browsers does not sync this state; clearing site data removes it.</span><span lang="zh">资金、座位指令与偏好保存在当前来源和玩家名字对应的浏览器存储中。线上填写的连接 key 也会保留，直到 Clear key。更换浏览器不会同步，清理站点数据会移除它们。</span></p>
+      <div class="recordings" style="margin-top:20px">
+        <details><summary><span lang="en">Watch desktop gameplay</span><span lang="zh">查看桌面端实录</span></summary><img src="images/gameplay-desktop.gif" width="960" height="675" loading="lazy" alt="Desktop poker hand gameplay" /></details>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
     <p>
-      <span lang="en">UI/UX inspired by <a href="https://offsuit.app/">Offsuit</a>; not affiliated. AI brand icons from <a href="https://github.com/lobehub/lobe-icons">LobeHub Icons</a>. Brand marks belong to their owners.</span>
-      <span lang="zh">UI/UX 设计灵感来自 <a href="https://offsuit.app/">Offsuit</a>（与其无关联）。AI 品牌图标来自 <a href="https://github.com/lobehub/lobe-icons">LobeHub Icons</a>，品牌标识归各自所有者。</span>
+      <span lang="en">UI/UX inspired by <a href="https://offsuit.app/">Offsuit</a> (not affiliated). AI icons from <a href="https://github.com/lobehub/lobe-icons">LobeHub Icons</a>.</span>
+      <span lang="zh">UI/UX 灵感来自 <a href="https://offsuit.app/">Offsuit</a>（无关联）。AI 图标来自 <a href="https://github.com/lobehub/lobe-icons">LobeHub Icons</a>。</span>
     </p>
-    <p><a href="https://github.com/SonghaiFan/frankie-poker"><span lang="en">Source ↗</span><span lang="zh">源代码 ↗</span></a> · <a href="https://github.com/SonghaiFan/frankie-poker/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/SonghaiFan/frankie-poker/blob/main/THIRD_PARTY_NOTICES.md"><span lang="en">Third-party notices</span><span lang="zh">第三方声明</span></a></p>
+    <p><a href="https://github.com/SonghaiFan/frankie-poker">GitHub ↗</a> · <a href="https://github.com/SonghaiFan/frankie-poker/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/SonghaiFan/frankie-poker/blob/main/THIRD_PARTY_NOTICES.md"><span lang="en">Third-party notices</span><span lang="zh">第三方声明</span></a></p>
   </footer>
 
   <script src="hand.js" defer></script>
@@ -247,7 +231,6 @@
       try { saved = localStorage.getItem('frankie-site-lang'); } catch (e) {}
       setLang(saved || 'en');
       buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.setLang); }); });
-
     })();
   </script>
 <nav aria-label="Frankie projects" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:28px"><a href="https://songhaifan.github.io/frankie-brain/" title="brain"><img src="series/brain.svg" width="28" height="28" alt="brain"></a><a href="https://songhaifan.github.io/frankie-cards/" title="cards"><img src="series/cards.svg" width="28" height="28" alt="cards"></a><a href="https://songhaifan.github.io/frankie-dictionary/" title="dictionary"><img src="series/dictionary.svg" width="28" height="28" alt="dictionary"></a><a href="https://songhaifan.github.io/frankie-generative-art/" title="generative-art"><img src="series/generative-art.svg" width="28" height="28" alt="generative-art"></a><a href="https://songhaifan.github.io/frankie-goal/" title="goal"><img src="series/goal.svg" width="28" height="28" alt="goal"></a><a href="https://songhaifan.github.io/frankie-guitar/" title="guitar"><img src="series/guitar.svg" width="28" height="28" alt="guitar"></a><a href="https://songhaifan.github.io/frankie-list/" title="list"><img src="series/list.svg" width="28" height="28" alt="list"></a><a href="https://songhaifan.github.io/frankie-mbti/" title="mbti"><img src="series/mbti.svg" width="28" height="28" alt="mbti"></a><a href="https://songhaifan.github.io/frankie-onitama/" title="onitama"><img src="series/onitama.svg" width="28" height="28" alt="onitama"></a><a href="https://songhaifan.github.io/frankie-poker/" title="poker"><img src="series/poker.svg" width="28" height="28" alt="poker"></a><a href="https://songhaifan.github.io/frankie-stocks/" title="stocks"><img src="series/stocks.svg" width="28" height="28" alt="stocks"></a><a href="https://songhaifan.github.io/frankie-tarot/" title="tarot"><img src="series/tarot.svg" width="28" height="28" alt="tarot"></a><a href="https://songhaifan.github.io/frankie-tarot-api/" title="tarot-api"><img src="series/tarot-api.svg" width="28" height="28" alt="tarot-api"></a><a href="https://songhaifan.github.io/frankie-werewolf/" title="werewolf"><img src="series/werewolf.svg" width="28" height="28" alt="werewolf"></a></nav></body>
