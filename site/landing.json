@@ -1,0 +1,10 @@
+{
+  "name": "Frankie Poker",
+  "variant": "felt-editorial",
+  "content": "index.html",
+  "stylesheet": "landing.css",
+  "hero": "images/practice-current.png",
+  "action": "https://poker.songhai.site",
+  "research": "RESEARCH.md",
+  "note": "Editorial content is bilingual in index.html; this manifest no longer generates screenshot chapters or gameplay controls."
+}
