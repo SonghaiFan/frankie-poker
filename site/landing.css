@@ -73,3 +73,11 @@
 /* The retained header icon needs the original 16px glyph footprint. */
 .pill svg { width: 16px; height: 16px; flex-shrink: 0; }
 .cta .btn { gap: 5px; }
+/* Product introduction restored alongside the retained technical reading. */
+.feature-note { grid-template-columns: 1fr; max-width: 760px; margin-top: 36px; }
+.asset-note { margin-top: 22px; color: var(--faint); font-size: 12px; line-height: 1.7; }
+.asset-note a { text-underline-offset: 4px; }
+.behind-heading { margin: 0 auto 28px; text-align: center; }
+.research-intro .intro { text-align: center; margin: 0 auto 28px; }
+#behind-table { scroll-margin-top: 100px; }
+@media (max-width: 520px) { #behind-table { scroll-margin-top: 155px; } }

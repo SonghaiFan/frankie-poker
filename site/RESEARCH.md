@@ -33,3 +33,7 @@ No live provider request, deployment re-verification, strategy benchmark, model 
 4. “A preview reveals the question.” Explain local request construction, probabilities and limits of parsing/schema.
 5. “A table without a model.” Explain key-free local rules as a way to experience the flow; no benchmark claim.
 6. Primary source reading links and compact local setup. Preserve #use, #streets and #start.
+
+## Presentation update — 2026-12-03
+
+The user's later request explicitly restores the original substantive product introduction, feature screenshots and six illustrated room cards before the retained technical chapters. This supersedes the earlier one-visual/no-venue editorial recommendation above; it does not alter the factual claim ledger. The existing technical prose and citations remain under “Behind the table”. Product setup and room details were checked against current owning implementation before restoration.
