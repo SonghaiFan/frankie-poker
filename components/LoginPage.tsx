@@ -61,11 +61,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLogin, isExiting, onOpen
           {/* The name of the game: the handwritten Frankie signature, Poker set beneath it */}
           <h1 aria-label={t.login.title} className="text-white">
             <FrankSignature title="Frankie" className="w-[260px] h-auto -ml-1" />
-            <span aria-hidden className="block mt-3 text-[40px] font-extralight leading-none tracking-tight">
-              Poker
-            </span>
           </h1>
-          <a href="https://github.com/SonghaiFan" className="mt-4 w-fit text-sm text-white/75 hover:text-white">songhai fan/范松海</a>
+          <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <span aria-hidden="true" className="text-[40px] font-extralight leading-none tracking-tight text-white">Poker</span>
+            <a href="https://github.com/SonghaiFan" className="text-xs text-white/70 hover:text-white hover:underline">{t.madeBy}</a>
+          </div>
         </div>
 
         <div className="px-5 flex flex-col gap-3">
