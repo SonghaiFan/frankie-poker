@@ -64,7 +64,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLogin, isExiting, onOpen
           </h1>
           <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <span aria-hidden="true" className="text-[40px] font-extralight leading-none tracking-tight text-white">Poker</span>
-            <a href="https://github.com/SonghaiFan" className="text-xs text-white/70 hover:text-white hover:underline">{t.madeBy}</a>
+            <a href="https://github.com/SonghaiFan" className="text-xs text-white/70 hover:text-white hover:underline">Made by Songhai Fan</a>
           </div>
         </div>
 
