@@ -4,7 +4,7 @@
 
 <p align="center">和语言模型一起打扑克。给它们策略，看看它们如何出牌。</p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-poker/">Introduction / 项目介绍</a> · <a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-poker/issues">Issues</a></p>
+<p align="center"><a href="https://poker.songhai.site">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 指南</a> · <a href="https://github.com/SonghaiFan/frankie-poker/issues">Issues</a></p>
 
 <p align="center"><img src="docs/images/gameplay-desktop.gif" width="760" alt="Frankie Poker — live desktop gameplay recording"></p>
 
@@ -20,6 +20,14 @@ cd frankie-poker
 npm ci
 npm run dev
 ```
+
+## Your first table / 第一张牌桌
+
+Choose Local Practice for offline opponents and virtual chips. For a model table, configure your own OpenRouter key in AI connection and edit the instructions for each seat. The hand log lets you compare decisions street by street using the public board and the acting seat’s visible information.
+
+本地练习使用离线对手和虚拟筹码。进入模型牌桌后，可以逐座位调整策略，在牌局日志中查看各街的行动。模型给出的行动频率由引擎结合当前合法动作执行。
+
+[Table quick start / 牌桌入门](docs/quickstart.zh-CN.md) · [Strategy variables / 策略变量](docs/variable-plugins.md)
 
 ## Architecture & Structure / 技术栈与目录结构
 
