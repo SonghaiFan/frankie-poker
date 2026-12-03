@@ -6,7 +6,6 @@ export interface Translations {
   langName: string;
   gameTitle: string;
   gameSubtitle: string;
-  madeBy: string;
   sysVersion: string;
 
   login: {
@@ -259,7 +258,6 @@ export const translations: Record<Language, Translations> = {
     langName: "English",
     gameTitle: "Frankie Poker",
     gameSubtitle: "Frankie Poker",
-    madeBy: "Made by Songhai Fan",
     sysVersion: "Sys v1.0.0",
 
     login: {
@@ -535,7 +533,6 @@ export const translations: Record<Language, Translations> = {
     langName: "中文",
     gameTitle: "Frankie Poker",
     gameSubtitle: "Frankie Poker",
-    madeBy: "范松海",
     sysVersion: "系统版本 v1.0.0",
 
     login: {
