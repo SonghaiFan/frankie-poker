@@ -259,7 +259,7 @@ export const translations: Record<Language, Translations> = {
     langName: "English",
     gameTitle: "Frankie Poker",
     gameSubtitle: "Frankie Poker",
-    madeBy: "Made by 范不着Frank",
+    madeBy: "songhai fan/范松海",
     sysVersion: "Sys v1.0.0",
 
     login: {
@@ -535,7 +535,7 @@ export const translations: Record<Language, Translations> = {
     langName: "中文",
     gameTitle: "Frankie Poker",
     gameSubtitle: "Frankie Poker",
-    madeBy: "由 范不着Frank 制作",
+    madeBy: "songhai fan/范松海",
     sysVersion: "系统版本 v1.0.0",
 
     login: {
