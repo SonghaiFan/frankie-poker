@@ -1,11 +1,11 @@
 # Poker editorial maintenance
 
-The Pages site explains the design behind the deployed App. `site/RESEARCH.md` is its claim ledger; read it before changing technical prose. `site/DESIGN.md` records the composition.
+The Pages site keeps its current researched content within the original green felt visual design, restored on 2026-12-03. It explains the design behind the deployed App. `site/RESEARCH.md` is its claim ledger; read it before changing technical prose. `site/DESIGN.md` records the composition.
 
 ## Sources and rendering
 
 - `site/index.html` owns all editorial content and the existing in-place language switch. Edit both `<span lang="en">` and `<span lang="zh">` copies, including captions and source labels.
-- `site/style.css` retains shared branding/language mechanics; `site/landing.css` owns the felt/cream editorial layout.
+- `site/style.css` is the original felt design from `e4b9471`; `site/landing.css` adds only layout for the current researched chapters. Preserve the radial green background, thin system sans headings, centered hero, white/dark pill actions and rounded table image.
 - `site/landing.py` copies the editorial stylesheet and hashes stylesheet/script references. It no longer manufactures a grouped landing from `landing.json`.
 - `scripts/build-site.sh` assembles `_site` without an App build or environment reads. It no longer extracts sample cards or serves a sample-hand widget.
 - Keep canonical/social metadata, App URL, signature and shared project footer intact.
