@@ -22,6 +22,3 @@ cp docs/images/lobby.png docs/images/strategy.png \
 touch "$out/.nojekyll"
 
 echo "Built $out/ ($(du -sh "$out" | cut -f1))"
-
-# Editorial page uses public assets; hash its stylesheet for cache-safe review.
-python3 site/landing.py "$out"
