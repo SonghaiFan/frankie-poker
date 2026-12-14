@@ -23,9 +23,20 @@ npm run dev
 
 ## Your first table / 第一张牌桌
 
-Choose Local Practice for offline opponents and virtual chips. For a model table, configure your own OpenRouter key in AI connection and edit the instructions for each seat. The hand log lets you compare decisions street by street using the public board and the acting seat’s visible information.
+No-Limit Texas Hold'em against live language models or offline local bots, with one shared virtual bankroll across six rooms:
 
-本地练习使用离线对手和虚拟筹码。进入模型牌桌后，可以逐座位调整策略，在牌局日志中查看各街的行动。模型给出的行动频率由引擎结合当前合法动作执行。
+无限注德州扑克实验场，可免密钥离线练习，也可接入真实大模型同桌对弈：
+
+- **Six rooms, one bankroll / 六个牌室，一份资金**：Warm up free in **Local Practice** (1,000 practice chips, rule-based opponents, no API key), or climb from `1/2` (*Footscray Social Room*) through *Box Hill*, *Glen Waverley*, and *Balwyn Hill* up to `2,500/5,000` (*Toorak Estate*). / 免登录即可在 **Local Practice** 用 1,000 免费筹码热身，也可随虚拟资金一路从 `1/2` 盲注打到 `2,500/5,000` 的 *Toorak Estate*。
+- **Live LLM opponents / 真实大模型同桌对弈**：Configure your own OpenRouter key in **AI connection** to seat GPT, Claude, Gemini, DeepSeek, Grok, Kimi, and JEV around the same table. / 点击头像打开 **AI 连接**填入自己的 OpenRouter Key，即可让多个主流大模型同桌博弈。
+- **Editable per-seat strategies & hand log / 可编辑策略与逐街复盘**：Customize each seat's instructions with live poker variables (made hand, draws, board texture, win chance), preview exact prompts street by street before playing, and follow every seat's VPIP, PFR, AF, and decision reasoning in the hand log. / 支持用实时牌局变量（成牌、听牌、牌面结构、胜率）定制每个座位的策略指令，上桌前逐街预览完整上下文，并在牌局日志中查看各座位 VPIP/PFR/AF 与行动解释。
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/lobby-current.png" alt="Six poker rooms, virtual bankroll, and customizable table seats / 六个牌室与座位配置大厅"></td>
+    <td width="50%"><img src="docs/images/strategy.png" alt="Editable AI strategy prompt and street-by-street decision preview with live poker variables / 可编辑 AI 策略提示词与逐街变量预览"></td>
+  </tr>
+</table>
 
 [Table quick start / 牌桌入门](docs/quickstart.zh-CN.md) · [Strategy variables / 策略变量](docs/variable-plugins.md)
 
@@ -39,7 +50,7 @@ Built with **React 19**, **TypeScript**, **Vite 6**, **Tailwind CSS 4**, **Frame
 - `components/` — Table UI, prompt editor, street preview, lobby, and AI connection settings<br>牌桌界面、提示词编辑器、逐街预览、大厅与 AI 连接配置组件
 - `services/` — Poker rules engine, prompt preview builder, OpenRouter provider clients, and bankroll storage<br>扑克引擎、请求预览构造、OpenRouter 模型适配与本地资金存储
 - `plugins/` — Extensible poker formula and algorithm plugins ([plugins/AGENTS.md](plugins/AGENTS.md))<br>可扩展的扑克变量公式与算法插件系统
-- `scripts/` — Local practice tests, variable plugin checks, AI connection test, tournament runner, and site build script<br>本地练习测试、变量插件测试、连接检测、锦标赛脚本与介绍页构建脚本
+- `scripts/` — Local practice tests, variable plugin checks, AI connection test, and headless tournament runner<br>本地练习测试、变量插件测试、连接检测与无头锦标赛脚本
 - `docs/` — [Agent guide](docs/agent-guide.md), [plugin guides](docs/algorithm-plugins.md), and [project guide](docs/guide.md) (also read [AGENTS.md](AGENTS.md))<br>[Agent 指南](docs/agent-guide.md)、[插件文档](docs/algorithm-plugins.md)与[项目指南](docs/guide.md)（同时参阅 [AGENTS.md](AGENTS.md)）
 
 ## Development & Testing / 开发与测试
