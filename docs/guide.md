@@ -131,7 +131,6 @@ Existing saves keep their historical `franks-holdem:` storage keys so renaming t
 npm run build
 ```
 
-Banner sources and update instructions: [README artwork](readme/README.md).
 
 ## License
 

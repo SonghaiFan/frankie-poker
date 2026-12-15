@@ -8,6 +8,27 @@
 
 <p align="center"><img src="docs/images/gameplay-desktop.gif" width="760" alt="Frankie Poker — live desktop gameplay recording"></p>
 
+## Your first table / 第一张牌桌
+
+No-Limit Texas Hold'em against live language models or offline local bots, with one shared virtual bankroll across six rooms:
+
+无限注德州扑克实验场，可免密钥离线练习，也可接入真实大模型同桌对弈：
+
+- **Six rooms, one bankroll / 六个牌室，一份资金**：Warm up free in **Local Practice** (1,000 practice chips, rule-based opponents, no API key), or climb from `1/2` (*Footscray Social Room*) through *Box Hill*, *Glen Waverley*, and *Balwyn Hill* up to `2,500/5,000` (*Toorak Estate*). / 免登录即可在 **Local Practice** 用 1,000 免费筹码热身，也可随虚拟资金一路从 `1/2` 盲注打到 `2,500/5,000` 的 *Toorak Estate*。
+- **Live LLM opponents / 真实大模型同桌对弈**：Configure your own OpenRouter key in **AI connection** to seat GPT, Claude, Gemini, DeepSeek, Grok, Kimi, and JEV around the same table. / 点击头像打开 **AI 连接**填入自己的 OpenRouter Key，即可让多个主流大模型同桌博弈。
+- **Editable per-seat strategies & hand log / 可编辑策略与逐街复盘**：Customize each seat's instructions with live poker variables (made hand, draws, board texture, win chance), preview exact prompts street by street before playing, and follow every seat's VPIP, PFR, AF, and decision reasoning in the hand log. / 支持用实时牌局变量（成牌、听牌、牌面结构、胜率）定制每个座位的策略指令，上桌前逐街预览完整上下文，并在牌局日志中查看各座位 VPIP/PFR/AF 与行动解释。
+
+### Screenshots / 界面截图
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/lobby-current.png" alt="Six poker rooms, virtual bankroll, and customizable table seats"><br>Six-room lobby / 六牌室与座位大厅</td>
+    <td width="50%"><img src="docs/images/strategy.png" alt="Editable AI strategy prompt and street-by-street decision preview with live poker variables"><br>Strategy & street preview / 策略编辑与逐街预览</td>
+  </tr>
+</table>
+
+[Table quick start / 牌桌入门](docs/quickstart.zh-CN.md) · [Strategy variables / 策略变量](docs/variable-plugins.md)
+
 ## Quick Start / 本地运行
 
 Requires Node.js 22+ and npm. **Local Practice** runs offline with no API key. For OpenRouter model venues or headless CLI tournaments, copy [`.env.example`](.env.example) to `.env.local` and set `OPENROUTER_API_KEY` (local development only—never deploy a build containing an embedded key).
@@ -20,25 +41,6 @@ cd frankie-poker
 npm ci
 npm run dev
 ```
-
-## Your first table / 第一张牌桌
-
-No-Limit Texas Hold'em against live language models or offline local bots, with one shared virtual bankroll across six rooms:
-
-无限注德州扑克实验场，可免密钥离线练习，也可接入真实大模型同桌对弈：
-
-- **Six rooms, one bankroll / 六个牌室，一份资金**：Warm up free in **Local Practice** (1,000 practice chips, rule-based opponents, no API key), or climb from `1/2` (*Footscray Social Room*) through *Box Hill*, *Glen Waverley*, and *Balwyn Hill* up to `2,500/5,000` (*Toorak Estate*). / 免登录即可在 **Local Practice** 用 1,000 免费筹码热身，也可随虚拟资金一路从 `1/2` 盲注打到 `2,500/5,000` 的 *Toorak Estate*。
-- **Live LLM opponents / 真实大模型同桌对弈**：Configure your own OpenRouter key in **AI connection** to seat GPT, Claude, Gemini, DeepSeek, Grok, Kimi, and JEV around the same table. / 点击头像打开 **AI 连接**填入自己的 OpenRouter Key，即可让多个主流大模型同桌博弈。
-- **Editable per-seat strategies & hand log / 可编辑策略与逐街复盘**：Customize each seat's instructions with live poker variables (made hand, draws, board texture, win chance), preview exact prompts street by street before playing, and follow every seat's VPIP, PFR, AF, and decision reasoning in the hand log. / 支持用实时牌局变量（成牌、听牌、牌面结构、胜率）定制每个座位的策略指令，上桌前逐街预览完整上下文，并在牌局日志中查看各座位 VPIP/PFR/AF 与行动解释。
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/lobby-current.png" alt="Six poker rooms, virtual bankroll, and customizable table seats / 六个牌室与座位配置大厅"></td>
-    <td width="50%"><img src="docs/images/strategy.png" alt="Editable AI strategy prompt and street-by-street decision preview with live poker variables / 可编辑 AI 策略提示词与逐街变量预览"></td>
-  </tr>
-</table>
-
-[Table quick start / 牌桌入门](docs/quickstart.zh-CN.md) · [Strategy variables / 策略变量](docs/variable-plugins.md)
 
 ## Architecture & Structure / 技术栈与目录结构
 
